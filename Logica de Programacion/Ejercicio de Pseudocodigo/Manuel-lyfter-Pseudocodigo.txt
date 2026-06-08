@@ -1,0 +1,47 @@
+1. INICIO
+2. Declarar precio_producto = 0
+3. Declarar descuento = 0
+4. Declarar precio_final = 0
+5. Mostrar "Ingrese precio del producto: "
+6. Pedir precio_producto
+7. Si (precio_producto < 100), entonces:
+	a. descuento = precio_producto * 0.02
+8. Sino:
+	b. descuento = precio_producto * 0.1
+9. FinSi
+10. precio_final = precio_producto - descuento
+11. Mostrar "El precio final del producto es: "
+12. Mostrar precio_final
+13. FIN
+___________________________________________________________
+
+1. INICIO
+2. Declarar tiempo_segundos = 0
+3. Declarar diferencia_segundos = 0
+4. Mostrar "Ingrese un tiempo en segundos: "
+5. Pedir tiempo_segundos
+7. Si (tiempo_segundos < 600), entonces:
+	a. diferencia = 600 - tiempo_segundos
+	b. Mostrar diferencia
+8. Sino:
+	a. Si (tiempo_segundos > 600), entonces:
+		i. Mostrar "Mayor"
+	b. Sino:
+		i. Mostrar "Igual"
+	c. FinSi
+9. FinSi
+10. FIN
+
+__________________________________________________________
+
+1. INICIO
+2. Declarar numero = 0
+3. Declarar contador = 0
+4. Declarar suma_progresiva = 0
+5. Mostrar "Ingrese un numero: "
+6. Pedir numero
+7. Mientras que (contador <= numero), entonces:
+	a. suma_progresiva = suma_progresiva + 1
+8. FinMientras
+9. Mostrar "La suma desde 1 hasta ", numero, " es: ", suma
+10. FIN 
